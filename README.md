@@ -17,7 +17,7 @@ Key Features
 - Data visualization for better decision-making.
 
 Project Preview
-![Dashboard Preview](Screenshots/screenshot.png)
+![Dashboard Preview](in the uploaded files)
 
 How to Use
 1. Download the Excel workbook from this repository.
@@ -26,5 +26,5 @@ How to Use
 4. Explore the interactive dashboard.
 
 Project Files
-- `Sales_Dashboard.xlsm` – Main Excel dashboard.
+- `EXCEL DASHBOARD PROJECT.xlsm` – Main Excel dashboard.
 - `Screenshots/` – Dashboard preview images.
